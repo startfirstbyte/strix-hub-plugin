@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "plugin": {
+      "command": "program",
+      "args": [],
+      "env": { "EXAMPLE_TOKEN": "" }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "strix-hub-plugin",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node --test scripts/check.test.mjs && node scripts/check.mjs"
+  }
+}
