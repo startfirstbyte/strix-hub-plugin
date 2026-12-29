@@ -29,3 +29,7 @@ An MCP server runs with your access, outside the provider sandbox. Add only prog
 ## Contribute
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+[MIT](LICENSE). By contributing, you agree to share your work under the same license.
